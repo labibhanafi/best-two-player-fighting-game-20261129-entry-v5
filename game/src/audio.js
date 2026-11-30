@@ -9,15 +9,26 @@ export class SoundBank {
   }
 
   ensure() {
-    if (!this.ctx) {
-      const AudioContext = window.AudioContext || window.webkitAudioContext;
-      if (!AudioContext) return;
-      this.ctx = new AudioContext();
-      this.master = this.ctx.createGain();
-      this.master.gain.value = 0.35;
-      this.master.connect(this.ctx.destination);
+    // Fully guarded: autoplay policies and headless harnesses may refuse
+    // or break audio in any way they like — the game must play identically
+    // with the sound dead, and nothing here may ever throw.
+    try {
+      if (!this.ctx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContext) return;
+        this.ctx = new AudioContext();
+        this.master = this.ctx.createGain();
+        this.master.gain.value = 0.35;
+        this.master.connect(this.ctx.destination);
+      }
+      if (this.ctx.state === 'suspended') {
+        const resumed = this.ctx.resume();
+        if (resumed && typeof resumed.catch === 'function') void resumed.catch(() => {});
+      }
+    } catch {
+      this.ctx = null;
+      this.master = null;
     }
-    if (this.ctx.state === 'suspended') void this.ctx.resume();
   }
 
   toggleMute() {

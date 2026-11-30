@@ -66,10 +66,10 @@ export class Renderer {
     grad.addColorStop(1, '#ff5a00');
     ctx.fillStyle = grad;
     ctx.font = '800 64px system-ui, sans-serif';
-    ctx.fillText('EMBER CLASH IV', VIEW_WIDTH / 2, 96);
+    ctx.fillText('EMBER CLASH V', VIEW_WIDTH / 2, 96);
     ctx.fillStyle = '#7ec3ff';
     ctx.font = '700 20px system-ui, sans-serif';
-    ctx.fillText('SIX FIGHTERS · THREE STAGES · PARRY · THROW · JUGGLE', VIEW_WIDTH / 2, 130);
+    ctx.fillText('SIX FIGHTERS · THREE STAGES · THE RIVAL LEARNS', VIEW_WIDTH / 2, 130);
     const pulse = 0.6 + Math.sin(t * 4) * 0.4;
     ctx.globalAlpha = pulse;
     ctx.fillStyle = '#ffffff';
@@ -750,10 +750,10 @@ export class Renderer {
     grad.addColorStop(1, '#ff5a00');
     ctx.fillStyle = grad;
     ctx.font = '800 88px system-ui, sans-serif';
-    ctx.fillText('EMBER CLASH IV', VIEW_WIDTH / 2, 138);
+    ctx.fillText('EMBER CLASH V', VIEW_WIDTH / 2, 138);
     ctx.fillStyle = '#7ec3ff';
     ctx.font = '700 25px system-ui, sans-serif';
-    ctx.fillText('FORGE · FLOOD · SKY — SIX FIGHTERS · THREE STAGES · BEST OF 3', VIEW_WIDTH / 2, 178);
+    ctx.fillText('FORGE · FLOOD · SKY — SIX FIGHTERS · AN ADAPTIVE RIVAL · BEST OF 3', VIEW_WIDTH / 2, 178);
     // The roster strip: every fighter, name and trade.
     FIGHTER_IDS.forEach((id, i) => {
       const def = FIGHTERS[id];

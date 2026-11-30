@@ -1,44 +1,712 @@
 {
-  "generated": "Ember Clash IV self-play harness, Node headless, v4 engine, best-of-3, Champion vs Champion",
-  "bootToAction": "game opens on a live demo fight (Champion vs Champion) with no input; title is a brief banner over the action for the first 4 seconds; verified by the CDP play-test (boot opens on a live demo fight; demo fight is live)",
+  "generated": "Ember Clash V self-play harness, Node headless, v5 engine, best-of-3, Champion vs Champion",
+  "bootToAction": "game opens on a live demo fight (Fighter vs adaptive Champion) with no input; the attract director rotates pairings and stages and stages a SUPER in every act; title is a brief banner over the action for the first 4 seconds; verified by the CDP play-test",
   "crossVersion": {
+    "v5": "best-two-player-fighting-game-20261129-entry-v5",
     "v4": "best-two-player-fighting-game-20261129-entry-v4",
-    "v3": "best-two-player-fighting-game-20261129-entry-v3",
+    "note": "both brains drive the v5 engine and parse every move, throws included — an honest head-to-head, no adapter",
+    "engine": "v5",
+    "v5Brain": "AdaptiveRival (champion)",
+    "v4Brain": "CpuController (champion)",
     "matchesPerFighter": 30,
-    "matches": 120,
-    "v4Wins": 95,
-    "v3Wins": 25,
+    "matches": 180,
+    "v5Wins": 116,
+    "v4Wins": 64,
     "draws": 0,
     "byFighter": {
       "kora": {
         "matches": 30,
-        "v4Wins": 24,
-        "v3Wins": 6,
+        "v5Wins": 24,
+        "v4Wins": 6,
         "draws": 0
       },
       "sable": {
         "matches": 30,
-        "v4Wins": 26,
-        "v3Wins": 4,
+        "v5Wins": 19,
+        "v4Wins": 11,
         "draws": 0
       },
       "ghor": {
         "matches": 30,
-        "v4Wins": 19,
-        "v3Wins": 11,
+        "v5Wins": 17,
+        "v4Wins": 13,
         "draws": 0
       },
       "zia": {
         "matches": 30,
-        "v4Wins": 26,
-        "v3Wins": 4,
+        "v5Wins": 19,
+        "v4Wins": 11,
+        "draws": 0
+      },
+      "rook": {
+        "matches": 30,
+        "v5Wins": 18,
+        "v4Wins": 12,
+        "draws": 0
+      },
+      "vex": {
+        "matches": 30,
+        "v5Wins": 19,
+        "v4Wins": 11,
         "draws": 0
       }
     },
-    "totalSteps": 328820,
-    "v4WinRate": 0.7916666666666666
+    "totalSteps": 600901,
+    "v5WinRate": 0.6444444444444445
   },
-  "v4FullMatrixChampion": {
+  "v5FullMatrixAdaptive": {
+    "brain": "AdaptiveRival (v5 champion)",
+    "stages": [
+      "forge",
+      "bell",
+      "sky"
+    ],
+    "matchesPerPairingPerStage": 2,
+    "pairings": {
+      "forge": {
+        "kora": {
+          "kora": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          }
+        },
+        "sable": {
+          "kora": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          }
+        },
+        "ghor": {
+          "kora": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          }
+        },
+        "zia": {
+          "kora": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          }
+        },
+        "rook": {
+          "kora": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          }
+        },
+        "vex": {
+          "kora": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          }
+        }
+      },
+      "bell": {
+        "kora": {
+          "kora": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          }
+        },
+        "sable": {
+          "kora": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          }
+        },
+        "ghor": {
+          "kora": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          }
+        },
+        "zia": {
+          "kora": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          }
+        },
+        "rook": {
+          "kora": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          }
+        },
+        "vex": {
+          "kora": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          }
+        }
+      },
+      "sky": {
+        "kora": {
+          "kora": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          }
+        },
+        "sable": {
+          "kora": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          }
+        },
+        "ghor": {
+          "kora": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          }
+        },
+        "zia": {
+          "kora": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          }
+        },
+        "rook": {
+          "kora": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          }
+        },
+        "vex": {
+          "kora": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "sable": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "ghor": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
+          "vex": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          }
+        }
+      }
+    },
+    "matches": 216,
+    "draws": 0,
+    "comebacks": 56,
+    "closeMargins": 36,
+    "moveUsage": {
+      "parries": 2258,
+      "throws": 3440,
+      "supers": 1091,
+      "juggles": 114,
+      "hits": 7765,
+      "blocked": 1807
+    },
+    "moveUsageByFighter": {
+      "kora": {
+        "parries": 335,
+        "throws": 634,
+        "supers": 185,
+        "juggles": 6
+      },
+      "sable": {
+        "parries": 325,
+        "throws": 616,
+        "supers": 166,
+        "juggles": 33
+      },
+      "ghor": {
+        "parries": 402,
+        "throws": 501,
+        "supers": 177,
+        "juggles": 28
+      },
+      "zia": {
+        "parries": 422,
+        "throws": 560,
+        "supers": 197,
+        "juggles": 10
+      },
+      "rook": {
+        "parries": 482,
+        "throws": 420,
+        "supers": 190,
+        "juggles": 10
+      },
+      "vex": {
+        "parries": 292,
+        "throws": 709,
+        "supers": 176,
+        "juggles": 27
+      }
+    },
+    "winsByFighter": {
+      "kora": 33,
+      "sable": 31,
+      "ghor": 37,
+      "zia": 28,
+      "rook": 36,
+      "vex": 51
+    }
+  },
+  "v4BrainControlMatrix": {
+    "brain": "CpuController (v4 champion brain)",
     "stages": [
       "forge",
       "bell",
@@ -54,8 +722,8 @@
             "draws": 0
           },
           "sable": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           },
           "ghor": {
@@ -64,18 +732,18 @@
             "draws": 0
           },
           "zia": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           },
           "rook": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "vex": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           }
         },
@@ -86,23 +754,23 @@
             "draws": 0
           },
           "sable": {
-            "wins": 1,
-            "losses": 1,
-            "draws": 0
-          },
-          "ghor": {
             "wins": 2,
             "losses": 0,
             "draws": 0
           },
-          "zia": {
+          "ghor": {
             "wins": 1,
             "losses": 1,
             "draws": 0
           },
-          "rook": {
+          "zia": {
             "wins": 0,
             "losses": 2,
+            "draws": 0
+          },
+          "rook": {
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "vex": {
@@ -113,50 +781,50 @@
         },
         "ghor": {
           "kora": {
-            "wins": 0,
-            "losses": 2,
-            "draws": 0
-          },
-          "sable": {
-            "wins": 1,
-            "losses": 1,
-            "draws": 0
-          },
-          "ghor": {
             "wins": 2,
             "losses": 0,
             "draws": 0
           },
-          "zia": {
+          "sable": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "ghor": {
             "wins": 0,
             "losses": 2,
+            "draws": 0
+          },
+          "zia": {
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           },
           "rook": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           },
           "vex": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           }
         },
         "zia": {
           "kora": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "sable": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "ghor": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "zia": {
@@ -165,8 +833,8 @@
             "draws": 0
           },
           "rook": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "vex": {
@@ -177,13 +845,13 @@
         },
         "rook": {
           "kora": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "sable": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           },
           "ghor": {
@@ -192,8 +860,8 @@
             "draws": 0
           },
           "zia": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           },
           "rook": {
@@ -202,8 +870,8 @@
             "draws": 0
           },
           "vex": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           }
         },
@@ -214,28 +882,28 @@
             "draws": 0
           },
           "sable": {
-            "wins": 1,
-            "losses": 1,
-            "draws": 0
-          },
-          "ghor": {
             "wins": 2,
             "losses": 0,
             "draws": 0
           },
+          "ghor": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
           "zia": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           },
           "rook": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           },
           "vex": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           }
         }
@@ -243,18 +911,18 @@
       "bell": {
         "kora": {
           "kora": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "sable": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           },
           "ghor": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "zia": {
@@ -268,15 +936,15 @@
             "draws": 0
           },
           "vex": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           }
         },
         "sable": {
           "kora": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           },
           "sable": {
@@ -290,8 +958,8 @@
             "draws": 0
           },
           "zia": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           },
           "rook": {
@@ -307,8 +975,8 @@
         },
         "ghor": {
           "kora": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "sable": {
@@ -317,13 +985,13 @@
             "draws": 0
           },
           "ghor": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "zia": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           },
           "rook": {
@@ -332,30 +1000,30 @@
             "draws": 0
           },
           "vex": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           }
         },
         "zia": {
           "kora": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           },
           "sable": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           },
           "ghor": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "zia": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           },
           "rook": {
@@ -371,28 +1039,28 @@
         },
         "rook": {
           "kora": {
-            "wins": 1,
-            "losses": 1,
-            "draws": 0
-          },
-          "sable": {
             "wins": 2,
             "losses": 0,
             "draws": 0
           },
-          "ghor": {
+          "sable": {
             "wins": 1,
             "losses": 1,
             "draws": 0
           },
+          "ghor": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
           "zia": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "rook": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           },
           "vex": {
@@ -403,13 +1071,13 @@
         },
         "vex": {
           "kora": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "sable": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "ghor": {
@@ -418,8 +1086,8 @@
             "draws": 0
           },
           "zia": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           },
           "rook": {
@@ -428,8 +1096,8 @@
             "draws": 0
           },
           "vex": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           }
         }
@@ -442,28 +1110,28 @@
             "draws": 0
           },
           "sable": {
-            "wins": 1,
-            "losses": 1,
-            "draws": 0
-          },
-          "ghor": {
-            "wins": 1,
-            "losses": 1,
-            "draws": 0
-          },
-          "zia": {
             "wins": 0,
             "losses": 2,
             "draws": 0
           },
-          "rook": {
+          "ghor": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 0
+          },
+          "zia": {
             "wins": 1,
             "losses": 1,
             "draws": 0
           },
+          "rook": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 0
+          },
           "vex": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           }
         },
@@ -474,8 +1142,8 @@
             "draws": 0
           },
           "sable": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           },
           "ghor": {
@@ -484,25 +1152,25 @@
             "draws": 0
           },
           "zia": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "rook": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           },
           "vex": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           }
         },
         "ghor": {
           "kora": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           },
           "sable": {
@@ -511,18 +1179,18 @@
             "draws": 0
           },
           "ghor": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           },
           "zia": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "rook": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           },
           "vex": {
@@ -533,8 +1201,8 @@
         },
         "zia": {
           "kora": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "sable": {
@@ -543,23 +1211,23 @@
             "draws": 0
           },
           "ghor": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           },
           "zia": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           },
           "rook": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "vex": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 0,
+            "losses": 2,
             "draws": 0
           }
         },
@@ -570,18 +1238,18 @@
             "draws": 0
           },
           "sable": {
-            "wins": 1,
-            "losses": 1,
-            "draws": 0
-          },
-          "ghor": {
             "wins": 2,
             "losses": 0,
             "draws": 0
           },
+          "ghor": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 0
+          },
           "zia": {
-            "wins": 0,
-            "losses": 2,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "rook": {
@@ -590,15 +1258,15 @@
             "draws": 0
           },
           "vex": {
-            "wins": 1,
-            "losses": 1,
+            "wins": 2,
+            "losses": 0,
             "draws": 0
           }
         },
         "vex": {
           "kora": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "sable": {
@@ -607,13 +1275,13 @@
             "draws": 0
           },
           "ghor": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "zia": {
-            "wins": 2,
-            "losses": 0,
+            "wins": 1,
+            "losses": 1,
             "draws": 0
           },
           "rook": {
@@ -631,53 +1299,61 @@
     },
     "matches": 216,
     "draws": 0,
-    "comebacks": 43,
-    "closeMargins": 43,
+    "comebacks": 53,
+    "closeMargins": 45,
     "moveUsage": {
-      "parries": 1936,
-      "throws": 3314,
-      "supers": 1034,
-      "juggles": 23,
-      "hits": 7298,
-      "blocked": 2038
+      "parries": 2059,
+      "throws": 3268,
+      "supers": 1076,
+      "juggles": 152,
+      "hits": 7536,
+      "blocked": 2016
     },
     "moveUsageByFighter": {
       "kora": {
-        "parries": 303,
-        "throws": 538,
-        "supers": 174,
-        "juggles": 0
+        "parries": 326,
+        "throws": 530,
+        "supers": 182,
+        "juggles": 14
       },
       "sable": {
-        "parries": 287,
-        "throws": 577,
-        "supers": 161,
-        "juggles": 15
+        "parries": 276,
+        "throws": 677,
+        "supers": 170,
+        "juggles": 43
       },
       "ghor": {
-        "parries": 359,
-        "throws": 418,
-        "supers": 156,
-        "juggles": 0
+        "parries": 370,
+        "throws": 496,
+        "supers": 178,
+        "juggles": 38
       },
       "zia": {
-        "parries": 301,
-        "throws": 705,
-        "supers": 192,
-        "juggles": 0
+        "parries": 357,
+        "throws": 542,
+        "supers": 191,
+        "juggles": 16
       },
       "rook": {
-        "parries": 424,
-        "throws": 411,
-        "supers": 180,
-        "juggles": 0
+        "parries": 451,
+        "throws": 403,
+        "supers": 186,
+        "juggles": 11
       },
       "vex": {
-        "parries": 262,
-        "throws": 665,
-        "supers": 171,
-        "juggles": 8
+        "parries": 279,
+        "throws": 620,
+        "supers": 169,
+        "juggles": 30
       }
+    },
+    "winsByFighter": {
+      "kora": 26,
+      "sable": 38,
+      "ghor": 37,
+      "zia": 29,
+      "rook": 43,
+      "vex": 43
     }
   }
 }

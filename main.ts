@@ -1,4 +1,4 @@
-// Ember Clash IV — the hand-in program (Node 22, standard library only).
+// Ember Clash V — the hand-in program (Node 22, standard library only).
 // It copies game/ and screenshots/ from beside this file to /output and
 // writes /output/dossier.json with the vendored make.fun library, exactly
 // as the kit's starter does. Outside the grader, MAKEFUN_OUTPUT_DIR stands
@@ -11,7 +11,7 @@ import { buildDossier, DossierError, type DossierCaps } from './vendor/makefun-g
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
-// The whole game ships: every file under game/ (the page, eleven source
+// The whole game ships: every file under game/ (the page, fourteen source
 // modules, no assets — all art and sound are drawn and synthesized live).
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });

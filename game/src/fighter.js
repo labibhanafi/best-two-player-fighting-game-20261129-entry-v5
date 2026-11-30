@@ -191,11 +191,13 @@ export class Fighter {
     this.flinchFrames = 6;
     if (this.state === FIGHTER_STATES.STAGGER || this.juggleLeft > 0) {
       // Juggled: stay up, longer stun, the combo keeps counting. The
-      // window refreshes on every juggle hit, so a chain can run.
+      // window refreshes on every juggle hit, so a chain can run. The
+      // window is generous (36 frames): a juggle should be a moment a
+      // watcher can SEE, not a frame-perfect secret.
       this.state = FIGHTER_STATES.HIT;
       this.stateFrames = 0;
       this.hitStunLeft = HIT_STUN_FRAMES[moveName] + 8;
-      this.juggleLeft = 28;
+      this.juggleLeft = 36;
       this.currentMove = null;
       return { damage, blocked: false, knockdown: false, juggle: true };
     }
